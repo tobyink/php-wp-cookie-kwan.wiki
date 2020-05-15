@@ -18,4 +18,6 @@ The plugin gives you a couple of shortcodes you can use:
 
 These can be used to hide and show parts of a page depending on whether cookies have been consented to.
 
+(You can set `else="some html"` to do an if/then/else thing.)
+
 It also provides a `cookie_consent_given()` function which can be used in other WordPress plugins or in your theme, to determine if consent has been given.
